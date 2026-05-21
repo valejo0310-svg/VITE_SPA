@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite</title>
+  </head>
+  <body>
+    <div id="app">
+     <div class="h-screen w-screen grid grid-cols-1 md:grid-cols-2">
+      <div class="col-span-1 w-full h-full bg-indigo-300 grip place-items-center" id="form-container">
+        <form class="bg-indigo-300">
+          <div class="flex flex-col">
+            <label for="username">Username</label>
+            <input type="text" name="username" class="border py-1 px-2 rounded-lg"placeholder="Jhon Doe">
+            <label for="Password">Password</label>
+            <input type="password" name="username" class="border py-1 px-2 rounded-lg"placeholder="******">
+          </div>
+        </form>
+      </div>
+      <div class="col-span-1 w-full h-full hidden md:block bg-violet-400" id="logo-container"></div>
+     </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
